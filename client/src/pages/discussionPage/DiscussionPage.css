@@ -1,0 +1,58 @@
+.discussion-page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md) var(--space-xxl);
+  animation: fadeIn var(--transition-slow) ease;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: var(--font-size-sm);
+  color: var(--color-green);
+  margin-bottom: var(--space-lg);
+  transition: color var(--transition-fast);
+}
+
+.back-link:hover {
+  color: var(--color-green-light);
+  text-decoration: underline;
+}
+
+.discussion-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.status-message {
+  text-align: center;
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  padding: var(--space-xxl) 0;
+}
+
+.status-message.error {
+  color: var(--color-error);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (min-width: 900px) {
+  .discussion-page {
+    padding: var(--space-xl) var(--space-xl) var(--space-xxl);
+  }
+
+  .discussion-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .discussion-content > * {
+    flex: 1;
+  }
+}
+
+@media (min-width: 1280px) {
+  .discussion-page {
+    padding: var(--space-xl) var(--space-xxl) var(--space-xxl);
+  }
+}

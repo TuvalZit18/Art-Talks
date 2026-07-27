@@ -1,0 +1,32 @@
+.picture-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  animation: slideUp var(--transition-slow) ease;
+}
+
+.picture-details img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.picture-details h2 {
+  font-size: var(--font-size-lg);
+  margin-top: var(--space-sm);
+}
+
+.picture-details .artist {
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (min-width: 900px) {
+  .picture-details h2 {
+    font-size: var(--font-size-xl);
+  }
+}

@@ -1,0 +1,44 @@
+.app-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  background-color: var(--color-green);
+  color: var(--color-butter);
+  font-family: var(--font-body);
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  margin-top: var(--space-xxl);
+}
+
+.footer-app-name {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+}
+
+.footer-author {
+  font-size: var(--font-size-md);
+}
+
+.footer-task {
+  font-size: var(--font-size-md);
+  opacity: 0.85;
+}
+
+.footer-stack {
+  font-size: var(--font-size-sm);
+  color: var(--color-butter-dark);
+  opacity: 0.85;
+  margin-top: var(--space-sm);
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (min-width: 900px) {
+  .app-footer {
+    padding: var(--space-xl) var(--space-xl);
+  }
+
+  .footer-app-name {
+    font-size: var(--font-size-xxl);
+  }
+}

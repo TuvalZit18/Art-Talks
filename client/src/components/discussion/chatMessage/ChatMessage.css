@@ -32,4 +32,9 @@
   flex-basis: 100%;
   font-size: var(--font-size-sm);
   color: var(--color-text);
+
+  /* Better handling of long messages */
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
